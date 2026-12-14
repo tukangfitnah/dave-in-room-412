@@ -1,3 +1,4 @@
+# This entry writes its one line to /output/entry.txt.
 # Dave in Room 412
 #
 # Entry for the make.fun bounty "The Funniest Excuse You Overslept With"
